@@ -11,8 +11,7 @@ It will keep lighting until next day dawn ,where incandescent lamp will start ag
 1. There is option to dimmer night lamp light, so that can emulate full moon night or even a cloudy night.
 1. There is option to change down time or evening from 20 minutes to everything else.
 1. There is backup li-ion battery 3.7v 1000mAh. It is for power system in power loss, of course it is not for any of lamps, it is used for keep
-arduino code for a period ,so that when power come back,programm operation continue from where is was left. It is major importance, because it
-aggects birds reproduction. In addidtin with a ups for lamps, it is 100% safe for birds.
+running arduino code for a period of time,so that when power come back,programm operation continue from where is was left. It is major importance for birds, because it affects birds reproduction. In addidtin with a ups for lamps, it is 100% safe for bird's healthy.
 
 ***
 
