@@ -1,7 +1,7 @@
 Welcome to the Day-emulate-for-birds wiki!
 
 Day emulation for grow up newborn’s birds.
-   There are 3 lambs that run sequencly so that emulate day light in an apartment below level ground.
+   There are 3 lamb that run sequency so that emulate day light in an apartment below level ground.
 
 * Incandescent lamp: It emulate dawn, in a period of 20 minutes it start glow until 100%. This happened from 7:00 – 7:20.
 * Fluorescent lamp: At 7:20 incandescent lamp will stop glowing and immediately fluorescent lamp will light for all period of day, emulate with that way sun light.
@@ -12,6 +12,7 @@ It will keep lighting until next day dawn ,where incandescent lamp will start ag
 1. There is option to change down time or evening from 20 minutes to everything else.
 1. There is backup li-ion battery 3.7v 1000mAh. It is for power system in power loss, of course it is not for any of lamps, it is used for keep
 running arduino code for a period of time,so that when power come back,programm operation continue from where is was left. It is major importance for birds, because it affects birds reproduction. In addidtin with a ups for lamps, it is 100% safe for bird's healthy.
+1. There are 4 indicative led, that can see at which state it is
 
 
 
