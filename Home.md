@@ -11,5 +11,5 @@ It will keep lighting until next day dawn ,where incandescent lamp will start ag
 There is option to dimmer night lamp light, so that can emulate full moon night or even a cloudy night.
 There is option to change down time or evening from 20 minutes to everything else.
 
-# You can see more in my page
+### You can see more in my page
 [Dimming 230V AC with Arduino](https://alfadex.com/2014/02/dimming-230v-ac-with-arduino-2/)
