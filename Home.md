@@ -13,6 +13,12 @@ It will keep lighting until next day dawn ,where incandescent lamp will start ag
 1. There is backup li-ion battery 3.7v 1000mAh. It is for power system in power loss, of course it is not for any of lamps, it is used for keep
 running arduino code for a period of time,so that when power come back,programm operation continue from where is was left. It is major importance for birds, because it affects birds reproduction. In addidtin with a ups for lamps, it is 100% safe for bird's healthy.
 
+
+![here](https://houtest-my.sharepoint.com/:i:/g/personal/std100057_ac_eap_gr/EWLMp5SIoRVMkUl98m-h7u0BNQnLXmOGHnVfheuBfgOJUw?e=Ige1Gt)
+
+
+
+
 ***
 
 
