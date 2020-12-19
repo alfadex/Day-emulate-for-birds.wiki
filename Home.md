@@ -14,9 +14,6 @@ It will keep lighting until next day dawn ,where incandescent lamp will start ag
 running arduino code for a period of time,so that when power come back,programm operation continue from where is was left. It is major importance for birds, because it affects birds reproduction. In addidtin with a ups for lamps, it is 100% safe for bird's healthy.
 
 
-![here](https://alfadex.com/wp-content/uploads/2020/12/schematic.png)
-
-
 
 
 ***
